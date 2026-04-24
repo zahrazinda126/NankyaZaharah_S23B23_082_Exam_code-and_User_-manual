@@ -1,0 +1,17 @@
+arrival_file,service_file,n_cars,mean_stime,utilization,mean_Wq,stddev_Wq,mean_W,mean_Lq
+d:\MAS2\traces\arrivals_lambda_050.txt,d:\MAS2\traces\service_deterministic.txt,10000,1.500000,0.759869,2.415118,2.835836,3.915118,1.223449
+d:\MAS2\traces\arrivals_lambda_050.txt,d:\MAS2\traces\service_exponential.txt,10000,1.497102,0.758401,4.917954,6.395733,6.415057,2.491334
+d:\MAS2\traces\arrivals_lambda_050.txt,d:\MAS2\traces\service_hyperexponential.txt,10000,1.522721,0.771379,5.320224,6.500004,6.842945,2.695116
+d:\MAS2\traces\arrivals_lambda_050.txt,d:\MAS2\traces\service_correlated_exp.txt,10000,1.250447,0.633451,1.956489,3.112286,3.206936,0.991117
+d:\MAS2\traces\arrivals_lambda_055.txt,d:\MAS2\traces\service_deterministic.txt,10000,1.500000,0.824459,3.624494,4.178102,5.124494,1.992166
+d:\MAS2\traces\arrivals_lambda_055.txt,d:\MAS2\traces\service_exponential.txt,10000,1.497102,0.822867,7.644605,9.111156,9.141707,4.201778
+d:\MAS2\traces\arrivals_lambda_055.txt,d:\MAS2\traces\service_hyperexponential.txt,10000,1.522721,0.836948,8.391694,9.450749,9.914415,4.612408
+d:\MAS2\traces\arrivals_lambda_055.txt,d:\MAS2\traces\service_correlated_exp.txt,10000,1.250447,0.687295,2.340714,3.430590,3.591161,1.286549
+d:\MAS2\traces\arrivals_lambda_060.txt,d:\MAS2\traces\service_deterministic.txt,10000,1.500000,0.913764,7.092923,7.074921,8.592923,4.320840
+d:\MAS2\traces\arrivals_lambda_060.txt,d:\MAS2\traces\service_exponential.txt,10000,1.497102,0.911999,15.537965,15.964178,17.035067,9.465359
+d:\MAS2\traces\arrivals_lambda_060.txt,d:\MAS2\traces\service_hyperexponential.txt,10000,1.522721,0.927605,17.883942,16.614891,19.406662,10.894472
+d:\MAS2\traces\arrivals_lambda_060.txt,d:\MAS2\traces\service_correlated_exp.txt,10000,1.250447,0.761743,3.532400,4.566718,4.782847,2.151854
+d:\MAS2\traces\arrivals_lambda_065.txt,d:\MAS2\traces\service_deterministic.txt,10000,1.500000,0.961085,26.470849,30.983545,27.970849,16.960494
+d:\MAS2\traces\arrivals_lambda_065.txt,d:\MAS2\traces\service_exponential.txt,10000,1.497102,0.959229,35.200774,32.441180,36.697876,22.553962
+d:\MAS2\traces\arrivals_lambda_065.txt,d:\MAS2\traces\service_hyperexponential.txt,10000,1.522721,0.975643,44.645861,37.941514,46.168582,28.605652
+d:\MAS2\traces\arrivals_lambda_065.txt,d:\MAS2\traces\service_correlated_exp.txt,10000,1.250447,0.801191,4.661122,5.851006,5.911570,2.986490
